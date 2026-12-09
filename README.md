@@ -4,11 +4,13 @@ Vienkārša Python programma filmu un datorspēļu pierakstīšanai.
 Galvenā repozitorija
 
 ## Autors un variants
-- **Autors: Oto Jauja**
-- **Izvēlētais variants: Abi**
+- Autors: Valters Sproģis, 11. klase
+- Izvēlētais variants: B (tkinter)
 
 ## Plānotie uzlabojumi
-- TODO: pievieno savas 2–3 plānotās funkcijas.
+- Filmu un spēļu meklēšanas funkcija.
+- Vērtējumu pievienošanas iespēja.
+- Filtrēšana pēc žanra.
 
 ## Kā palaist?
 TODO: pievieno īsu lietotāja ceļvedi.
