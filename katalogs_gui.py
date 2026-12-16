@@ -1,10 +1,5 @@
-<<<<<<< HEAD
 
 # Filmu un spēļu katalogs v0.2 (B variants - Tkinter)
-
-=======
-# Filmu un spēļu katalogs v0.2 (B variants - Tkinter)
->>>>>>> ab9cb43c63900b90403f0d492205eefec2a6aa23
 import tkinter as tk
 from tkinter import messagebox, ttk
 
@@ -16,7 +11,7 @@ katalogs = [
 ]
 
 
-<<<<<<< HEAD
+
 # Ievades datu pārbaude
 def parbaudit_ievadi(nosaukums, tips, zanrs, vertejums, statuss):
     nosaukums = nosaukums.strip()
@@ -72,7 +67,7 @@ def atjaunot_sarakstu():
 
 
 # Ievades lauku notīrīšana
-=======
+
 def parbaudit_ievadi(nosaukums, tips, zanrs, vertejums, statuss):
     nosaukums = nosaukums.strip()
     zanrs = zanrs.strip()
@@ -102,12 +97,12 @@ def atjaunot_sarakstu():
             ieraksts["statuss"]), tags=(ieraksts["statuss"],))
 
 
->>>>>>> ab9cb43c63900b90403f0d492205eefec2a6aa23
+
 def notirit_laukus():
     ievade_nosaukums.delete(0, tk.END)
     ievade_zanrs.delete(0, tk.END)
     ievade_vertejums.delete(0, tk.END)
-<<<<<<< HEAD
+
 
     tips_var.set("Filma")
     statuss_var.set("Plānots")
@@ -323,7 +318,7 @@ def izveidot_saskarni():
         sticky="ew"
     )
 
-=======
+
     tips_var.set("Filma")
     statuss_var.set("Plānots")
     ievade_nosaukums.focus_set()
@@ -404,15 +399,13 @@ def izveidot_saskarni():
     tk.Button(forma, text="Pievienot ierakstu", command=pievienot_ierakstu,
               bg="#2466aa", fg="white", activebackground="#1c548c", activeforeground="white",
               font=("Arial", 11, "bold"), padx=12, pady=5).grid(row=2, column=2, columnspan=2, padx=5, pady=6, sticky="ew")
->>>>>>> ab9cb43c63900b90403f0d492205eefec2a6aa23
+
     atjaunot_sarakstu()
     ievade_nosaukums.focus_set()
 
 
-<<<<<<< HEAD
+
 # Programmas palaišana
-=======
->>>>>>> ab9cb43c63900b90403f0d492205eefec2a6aa23
 if __name__ == "__main__":
     izveidot_saskarni()
     logs.mainloop()
